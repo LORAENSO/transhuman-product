@@ -1,0 +1,21 @@
+---
+import "../styles/bacheca.css";
+---
+
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bacheca Personale</title>
+  </head>
+  <body>
+    <div id="toolbar">
+      <button id="addImageBtn">📁 Carica immagine</button>
+      <button id="clearBtn">🗑️ Svuota bacheca</button>
+      <input type="file" id="fileInput" accept="image/*" style="display:none;" />
+    </div>
+
+    <div id="board"></div>
+
+    <script type="module" src="/scripts/bacheca.js"></script>
+  </body>
+</html>
